@@ -204,7 +204,7 @@ Author
 **Denis Mwangi**
 
 * GitHub: https://github.com/Mwas1515
-* Email:  deniswambui6@gmail.com
+* Email: deniswambui6@gmail.com
 
 **Vision**
 
