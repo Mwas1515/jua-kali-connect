@@ -86,7 +86,7 @@ cd jua-kali-connect
 
 Open index.html in any modern browser and view your site
 
-Prerequisites
+**Prerequisites**
 
 * Node.js (v16+)
 * Python (v3.10+)
