@@ -49,7 +49,7 @@ The system bridges the gap between traditional craftsmanship and morden technolo
 **Backend**
 - Django
 - django Rest Framework (DRF)
-- - PostgreSQL
+- PostgreSQL
 
 **DevOps & Deployment**
 - Docker
@@ -204,7 +204,7 @@ Author
 **Denis Mwangi**
 
 * GitHub: https://github.com/Mwas1515
-* Email: deniswambui6@.com
+* Email: deniswambui6@gmail.com
 
 **Vision**
 
