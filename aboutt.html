@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering HTML : A Complete Student Guide</title>
+</head>
+<body>
+    <!-- the header section for navigation -->
+    <header>    
+        <h1>Web Development Masterclass</h1>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="#links">Links</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#tables">Tables</a></li>
+                <li><a href="#forms">Forms</a></li>
+                <li><a href="mailto:theegamer1515@gmail.com">Email Instructor</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="links">
+            <h2> 1. Navigation & Pathing</h2>
+            <p>
+              <strong>Absolute Link</strong> points to an external site.
+              <a href="https://zinduaschool.com" target="_blank">Learn more</a>
+            </p>
+            
+            <p>
+              <strong>Relative  Link</strong> points to a resource or page within the same Website.
+              <a href="contact.html">Contact Us</a>
+            </p>
+            <p>
+              <strong>Internal  Link</strong> points to an internal resource in the same page.
+              <a href="#specialized">Jump to the Date & Color Picker</a>
+            </p>
+            
+        </section>           
+        <!-- Multimedia -->
+        <section id="media">
+          <h2>Multimedia and Responsive Graphics</h2>
+          <h3>Responsive images</h3>
+          <p>The browser chooses the best image based on the device width</p>
+          <img src="assets/images/music.jpg"
+              srcset="assets/images/eat.jpg 300w, assets/image/run.jpg 800w , assets/images/eat.jpg 1200w"
+              sizes="(max-width: 600px) 100vw, 50vw"
+              alt="Student working on a project" width="300px" height="300px">
+              <h3>Image Maps</h3>
+              <img src="assets/images/music.jpg" 
+              usemap="#deskmap"
+              alt="Desk" 
+              width="800" 
+              height="500">
+            <map name="deskmap">
+              <!-- Rectangle area (x1, y1, x2, y2) -->
+              <area shape="rect"
+              coords="34,44,270,350" 
+              href="https://zinduaschool.com"
+              target="_blank" 
+              alt="coding school">
+            <!-- Circular area (x, y radius) -->
+              <area shape="circle" 
+              coords="337, 300, 44" 
+              href="https://goggle.com" 
+              target="_self" 
+              alt="Search"> 
+            </map>
+            <!-- Video and Audio -->
+            <h3>Audio & Video Players</h3>
+            <audio controls style="width: 100%; margin-bottom: 10px;">
+                <source src="assets/audio/Pooh Shiesty - FDO [Official Music Video].mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+
+            <!-- The 'poster' attribute below adds the thumbnail image -->
+            <video width="100%" controls
+                <source src="assets/videos/Pooh Shiesty - FDO [Official Music Video].mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </main>
+
+
+</body>
+</html>

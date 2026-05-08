@@ -29,7 +29,7 @@ git clone https://github.com/Mwas1515/jua-kali-connect.git
 '''
 
 For more info visit [Zindua](https://zindua.com)
-![Awsome Coding](assets/images/jadon-johnson-VMBXsMjDOXQ-unsplash.jpg)
+![Awsome Coding](assets/images/music.jpg)
 
 Tables
 
